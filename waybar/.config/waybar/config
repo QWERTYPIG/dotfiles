@@ -13,7 +13,7 @@
  "hyprland/window"
  ],
  "modules-right": [
- "mpd",
+ //"mpd",
  "pulseaudio",
  "network",
  "network#vpn",
